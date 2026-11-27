@@ -28,32 +28,6 @@ turning engineering ideas into practical solutions.
 
 ---
 
-## 🛠️ Technical Skills
-
-### Mechanical Engineering
-- Engineering Drawing
-- product prototyping pactices
-- Manufacturing Technology
-- Product Design and Development
-
-### CAD & Design
-- AutoCAD — Learning
-- SolidWorks — Learning
-- 2D Engineering Drawing
-- 3D Modelling
-
-### Programming & Technology
-- Python — Learning
-- Arduino — Basic
-- Git and GitHub
-
-### Tools
-- MS Word
-- MS PowerPoint
-- GitHub
-
----
-
 ## 🚀 Featured Projects
 
 ### 🍺 Alcohol Detection and Vehicle Ignition Interlock
@@ -75,19 +49,7 @@ CAD modelling and product design concepts.
 ### ⚙️ Engineering Learning Projects
 
 Small projects and experiments developed while learning
-mechanical engineering and programming fundamentals.
-
----
-
-## 🎯 Areas of Interest
-
-- Mechanical Design Engineering
-- Electric Vehicles and Automotive Technology
-- CAD and 3D Modelling
-- Product Design and Prototyping
-- Manufacturing and Materials
-- Sustainable Engineering
-
+mechanical engineering and programming 
 ---
 
 ## 🌱 Currently Learning
